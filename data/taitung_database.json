@@ -1,6 +1,6 @@
 {
-  "version": "2026.11.01",
-  "updated_at": "2026-11-01",
+  "version": "2026.12.01",
+  "updated_at": "2026-12-01",
   "public_data_policy": "township-only-v1",
   "data_sources": [
     "臺東縣政府民政處人民團體名冊",
@@ -5020,5 +5020,5 @@
       "township": "臺東市"
     }
   ],
-  "latest_check_time": "2026-11-01 07:15:33"
+  "latest_check_time": "2026-12-01 17:09:56"
 }
